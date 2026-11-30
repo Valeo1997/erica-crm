@@ -134,7 +134,7 @@ secret is pasted the check is skipped, exactly as before.
 **`website-lead-capture.json`** — webhook (`/webhook/website-lead`) that the
 demo and fit-check forms on the marketing sites post to. It writes a
 `new_lead` row into the Ericka AI tenant. Fill the three placeholders, then
-activate. CORS is limited to the ericka-ai.com sites.
+activate. CORS is limited to the ericka-ai.com and ericaforplumbers.com sites.
 
 ## 8. Password-reset emails (one time, finishes the auth flow)
 

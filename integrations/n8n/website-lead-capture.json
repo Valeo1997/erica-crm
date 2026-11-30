@@ -7,7 +7,7 @@
         "path": "website-lead",
         "responseMode": "lastNode",
         "options": {
-          "allowedOrigins": "https://ericka-ai.com,https://www.ericka-ai.com,https://plumbers.ericka-ai.com"
+          "allowedOrigins": "https://ericka-ai.com,https://www.ericka-ai.com,https://plumbers.ericka-ai.com,https://ericaforplumbers.com,https://www.ericaforplumbers.com"
         }
       },
       "name": "Website Form Webhook",
